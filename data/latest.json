@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T21:15:38.895978+00:00",
+  "generated_at": "2026-12-01T10:43:05.715741+00:00",
   "cities": {
     "Якутск": {
       "coords": [
         62.0355,
         129.6755
       ],
-      "impact": 0.094,
+      "impact": 0.064,
       "alert": "green",
       "weather": {
-        "score": 0.1,
-        "val": "-32°C · пасмурно",
-        "icon": "☁",
-        "live": true,
-        "temp": -32.1,
-        "feels_like": -36.4,
-        "condition": "пасмурно",
-        "wmo_code": 3,
-        "wind": 1.5,
-        "wind_gusts": 4.7,
-        "precip": 0.0,
-        "snowfall": 0.0
+        "score": 0.0,
+        "val": "нет данных",
+        "icon": "🌡",
+        "live": false,
+        "temp": null,
+        "feels_like": null,
+        "condition": null,
+        "wmo_code": null,
+        "wind": null,
+        "wind_gusts": null,
+        "precip": null,
+        "snowfall": null
       },
       "events": {
         "score": 0.0,
@@ -43,7 +43,6 @@
         "icon": "📰"
       },
       "history": [
-        0.094,
         0.064,
         0.094,
         0.094,
@@ -66,7 +65,8 @@
         0.094,
         0.094,
         0.094,
-        0.094
+        0.094,
+        0.064
       ],
       "_raw_events": [],
       "_raw_news": [],
@@ -81,17 +81,17 @@
       "alert": "green",
       "weather": {
         "score": 0.0,
-        "val": "-6°C · пасмурно",
-        "icon": "☁",
-        "live": true,
-        "temp": -6.3,
-        "feels_like": -10.6,
-        "condition": "пасмурно",
-        "wmo_code": 3,
-        "wind": 7.3,
-        "wind_gusts": 19.4,
-        "precip": 0.0,
-        "snowfall": 0.0
+        "val": "нет данных",
+        "icon": "🌡",
+        "live": false,
+        "temp": null,
+        "feels_like": null,
+        "condition": null,
+        "wmo_code": null,
+        "wind": null,
+        "wind_gusts": null,
+        "precip": null,
+        "snowfall": null
       },
       "events": {
         "score": 0.0,
@@ -114,7 +114,6 @@
         "icon": "📰"
       },
       "history": [
-        0.268,
         0.118,
         0.268,
         0.118,
@@ -129,6 +128,7 @@
         0.118,
         0.118,
         0.268,
+        0.118,
         0.118,
         0.118,
         0.118,
@@ -148,21 +148,21 @@
         45.0355,
         38.9753
       ],
-      "impact": 0.107,
+      "impact": 0.092,
       "alert": "green",
       "weather": {
-        "score": 0.05,
-        "val": "-5°C · пасмурно",
-        "icon": "☁",
-        "live": true,
-        "temp": -4.7,
-        "feels_like": -10.0,
-        "condition": "пасмурно",
-        "wmo_code": 3,
-        "wind": 15.9,
-        "wind_gusts": 37.8,
-        "precip": 0.0,
-        "snowfall": 0.0
+        "score": 0.0,
+        "val": "нет данных",
+        "icon": "🌡",
+        "live": false,
+        "temp": null,
+        "feels_like": null,
+        "condition": null,
+        "wmo_code": null,
+        "wind": null,
+        "wind_gusts": null,
+        "precip": null,
+        "snowfall": null
       },
       "events": {
         "score": 0.0,
@@ -188,7 +188,6 @@
         0.092,
         0.092,
         0.092,
-        0.092,
         0.242,
         0.122,
         0.092,
@@ -208,7 +207,8 @@
         0.257,
         0.257,
         0.257,
-        0.107
+        0.107,
+        0.092
       ],
       "_raw_events": [],
       "_raw_news": [],
@@ -219,21 +219,21 @@
         54.9833,
         82.8964
       ],
-      "impact": 0.131,
+      "impact": 0.116,
       "alert": "green",
       "weather": {
-        "score": 0.05,
-        "val": "-9°C · пасмурно",
-        "icon": "☁",
-        "live": true,
-        "temp": -8.9,
-        "feels_like": -14.8,
-        "condition": "пасмурно",
-        "wmo_code": 3,
-        "wind": 17.7,
-        "wind_gusts": 32.0,
-        "precip": 0.0,
-        "snowfall": 0.0
+        "score": 0.0,
+        "val": "нет данных",
+        "icon": "🌡",
+        "live": false,
+        "temp": null,
+        "feels_like": null,
+        "condition": null,
+        "wmo_code": null,
+        "wind": null,
+        "wind_gusts": null,
+        "precip": null,
+        "snowfall": null
       },
       "events": {
         "score": 0.0,
@@ -257,7 +257,6 @@
       },
       "history": [
         0.116,
-        0.116,
         0.131,
         0.296,
         0.116,
@@ -279,7 +278,8 @@
         0.131,
         0.131,
         0.131,
-        0.131
+        0.131,
+        0.116
       ],
       "_raw_events": [],
       "_raw_news": [],
