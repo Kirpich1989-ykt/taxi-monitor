@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:42:04.724425+00:00",
+  "generated_at": "2026-12-23T21:14:47.541295+00:00",
   "cities": {
     "Якутск": {
       "coords": [
@@ -10,15 +10,15 @@
       "alert": "green",
       "weather": {
         "score": 0.1,
-        "val": "-47°C · преим. ясно",
+        "val": "-45°C · преим. ясно",
         "icon": "🌤",
         "live": true,
-        "temp": -47.0,
-        "feels_like": -52.5,
+        "temp": -45.4,
+        "feels_like": -50.9,
         "condition": "преим. ясно",
         "wmo_code": 1,
-        "wind": 9.0,
-        "wind_gusts": 28.8,
+        "wind": 8.7,
+        "wind_gusts": 38.2,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -77,19 +77,19 @@
         55.7558,
         37.6176
       ],
-      "impact": 0.133,
+      "impact": 0.118,
       "alert": "green",
       "weather": {
-        "score": 0.05,
-        "val": "+2°C · пасмурно",
+        "score": 0.0,
+        "val": "+1°C · пасмурно",
         "icon": "☁",
         "live": true,
-        "temp": 1.8,
-        "feels_like": -2.1,
+        "temp": 0.9,
+        "feels_like": -2.8,
         "condition": "пасмурно",
         "wmo_code": 3,
-        "wind": 12.3,
-        "wind_gusts": 31.7,
+        "wind": 9.7,
+        "wind_gusts": 25.9,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -114,7 +114,6 @@
         "icon": "📰"
       },
       "history": [
-        0.118,
         0.268,
         0.268,
         0.118,
@@ -137,7 +136,8 @@
         0.118,
         0.118,
         0.118,
-        0.133
+        0.133,
+        0.118
       ],
       "_raw_events": [],
       "_raw_news": [],
@@ -152,15 +152,15 @@
       "alert": "green",
       "weather": {
         "score": 0.0,
-        "val": "+3°C · преим. ясно",
+        "val": "+2°C · преим. ясно",
         "icon": "🌤",
         "live": true,
-        "temp": 3.1,
-        "feels_like": 0.1,
+        "temp": 1.6,
+        "feels_like": -1.8,
         "condition": "преим. ясно",
         "wmo_code": 1,
-        "wind": 7.2,
-        "wind_gusts": 15.8,
+        "wind": 8.6,
+        "wind_gusts": 20.2,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -226,11 +226,11 @@
         "val": "-24°C · ясно",
         "icon": "☀",
         "live": true,
-        "temp": -24.2,
-        "feels_like": -30.4,
+        "temp": -23.7,
+        "feels_like": -29.9,
         "condition": "ясно",
         "wmo_code": 0,
-        "wind": 14.9,
+        "wind": 15.4,
         "wind_gusts": 26.3,
         "precip": 0.0,
         "snowfall": 0.0
@@ -260,7 +260,6 @@
         0.131,
         0.131,
         0.131,
-        0.131,
         0.146,
         0.131,
         0.131,
@@ -278,6 +277,7 @@
         0.146,
         0.146,
         0.146,
+        0.161,
         0.161,
         0.161
       ],
