@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:44:11.756590+00:00",
+  "generated_at": "2026-12-26T16:15:26.047644+00:00",
   "cities": {
     "Якутск": {
       "coords": [
@@ -10,15 +10,15 @@
       "alert": "green",
       "weather": {
         "score": 0.1,
-        "val": "-41°C · пасмурно",
+        "val": "-40°C · пасмурно",
         "icon": "☁",
         "live": true,
-        "temp": -41.1,
-        "feels_like": -45.9,
+        "temp": -40.5,
+        "feels_like": -45.8,
         "condition": "пасмурно",
         "wmo_code": 3,
-        "wind": 4.0,
-        "wind_gusts": 9.0,
+        "wind": 7.7,
+        "wind_gusts": 14.8,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -84,12 +84,12 @@
         "val": "-2°C · пасмурно",
         "icon": "☁",
         "live": true,
-        "temp": -2.5,
-        "feels_like": -5.4,
+        "temp": -2.3,
+        "feels_like": -5.1,
         "condition": "пасмурно",
         "wmo_code": 3,
-        "wind": 1.8,
-        "wind_gusts": 7.2,
+        "wind": 1.6,
+        "wind_gusts": 4.0,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -114,7 +114,6 @@
         "icon": "📰"
       },
       "history": [
-        0.118,
         0.268,
         0.118,
         0.118,
@@ -137,6 +136,7 @@
         0.118,
         0.118,
         0.118,
+        0.118,
         0.118
       ],
       "_raw_events": [],
@@ -155,12 +155,12 @@
         "val": "+6°C · дождь слабый",
         "icon": "🌧",
         "live": true,
-        "temp": 6.4,
-        "feels_like": 3.6,
+        "temp": 5.9,
+        "feels_like": 3.9,
         "condition": "дождь слабый",
         "wmo_code": 61,
-        "wind": 7.9,
-        "wind_gusts": 23.0,
+        "wind": 4.7,
+        "wind_gusts": 12.6,
         "precip": 0.05,
         "snowfall": 0.0
       },
@@ -205,9 +205,9 @@
         0.092,
         0.092,
         0.092,
-        0.092,
         0.242,
         0.092,
+        0.242,
         0.242
       ],
       "_raw_events": [],
@@ -226,14 +226,14 @@
         "val": "-8°C · снег слабый",
         "icon": "🌨",
         "live": true,
-        "temp": -8.0,
-        "feels_like": -13.3,
+        "temp": -7.7,
+        "feels_like": -13.0,
         "condition": "снег слабый",
         "wmo_code": 71,
-        "wind": 14.7,
-        "wind_gusts": 30.6,
-        "precip": 0.03,
-        "snowfall": 0.02
+        "wind": 14.3,
+        "wind_gusts": 25.6,
+        "precip": 0.05,
+        "snowfall": 0.04
       },
       "events": {
         "score": 0.0,
@@ -256,7 +256,6 @@
         "icon": "📰"
       },
       "history": [
-        0.131,
         0.281,
         0.116,
         0.116,
@@ -278,6 +277,7 @@
         0.146,
         0.146,
         0.131,
+        0.281,
         0.281,
         0.281
       ],
