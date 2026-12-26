@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:54:18.331285+00:00",
+  "generated_at": "2026-12-26T09:44:11.756590+00:00",
   "cities": {
     "Якутск": {
       "coords": [
@@ -10,15 +10,15 @@
       "alert": "green",
       "weather": {
         "score": 0.1,
-        "val": "-38°C · пасмурно",
+        "val": "-41°C · пасмурно",
         "icon": "☁",
         "live": true,
-        "temp": -37.9,
-        "feels_like": -42.5,
+        "temp": -41.1,
+        "feels_like": -45.9,
         "condition": "пасмурно",
         "wmo_code": 3,
-        "wind": 3.1,
-        "wind_gusts": 9.7,
+        "wind": 4.0,
+        "wind_gusts": 9.0,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -81,15 +81,15 @@
       "alert": "green",
       "weather": {
         "score": 0.0,
-        "val": "-4°C · пасмурно",
+        "val": "-2°C · пасмурно",
         "icon": "☁",
         "live": true,
-        "temp": -3.6,
-        "feels_like": -6.8,
+        "temp": -2.5,
+        "feels_like": -5.4,
         "condition": "пасмурно",
         "wmo_code": 3,
-        "wind": 2.9,
-        "wind_gusts": 9.4,
+        "wind": 1.8,
+        "wind_gusts": 7.2,
         "precip": 0.0,
         "snowfall": 0.0
       },
@@ -114,7 +114,6 @@
         "icon": "📰"
       },
       "history": [
-        0.268,
         0.118,
         0.268,
         0.118,
@@ -137,6 +136,7 @@
         0.268,
         0.118,
         0.118,
+        0.118,
         0.118
       ],
       "_raw_events": [],
@@ -148,20 +148,20 @@
         45.0355,
         38.9753
       ],
-      "impact": 0.092,
+      "impact": 0.242,
       "alert": "green",
       "weather": {
-        "score": 0.0,
-        "val": "+6°C · пасмурно",
-        "icon": "☁",
+        "score": 0.5,
+        "val": "+6°C · дождь слабый",
+        "icon": "🌧",
         "live": true,
-        "temp": 5.9,
-        "feels_like": 3.1,
-        "condition": "пасмурно",
-        "wmo_code": 3,
-        "wind": 6.3,
-        "wind_gusts": 14.8,
-        "precip": 0.0,
+        "temp": 6.4,
+        "feels_like": 3.6,
+        "condition": "дождь слабый",
+        "wmo_code": 61,
+        "wind": 7.9,
+        "wind_gusts": 23.0,
+        "precip": 0.05,
         "snowfall": 0.0
       },
       "events": {
@@ -206,9 +206,9 @@
         0.092,
         0.092,
         0.092,
-        0.092,
         0.242,
-        0.092
+        0.092,
+        0.242
       ],
       "_raw_events": [],
       "_raw_news": [],
@@ -223,15 +223,15 @@
       "alert": "green",
       "weather": {
         "score": 0.55,
-        "val": "-10°C · снег слабый",
+        "val": "-8°C · снег слабый",
         "icon": "🌨",
         "live": true,
-        "temp": -9.6,
-        "feels_like": -15.6,
+        "temp": -8.0,
+        "feels_like": -13.3,
         "condition": "снег слабый",
         "wmo_code": 71,
-        "wind": 18.2,
-        "wind_gusts": 37.8,
+        "wind": 14.7,
+        "wind_gusts": 30.6,
         "precip": 0.03,
         "snowfall": 0.02
       },
@@ -257,7 +257,6 @@
       },
       "history": [
         0.131,
-        0.131,
         0.281,
         0.116,
         0.116,
@@ -279,6 +278,7 @@
         0.146,
         0.146,
         0.131,
+        0.281,
         0.281
       ],
       "_raw_events": [],
